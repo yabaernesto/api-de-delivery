@@ -16,3 +16,9 @@ Content-Type: application/json
   "email": "ernesto@gmail.com",
   "password": "123456"
 }
+
+###
+
+POST http://localhost:3333/deliveries
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJydWxlIjoiY3VzdG9tZXIiLCJpYXQiOjE3OTQ2NzU5MDAsImV4cCI6MTc5NDc2MjMwMCwic3ViIjoiMWJkYzU5ZGEtYzcwMi00OGYxLWJhNmMtYWFiZGUyYWFiOTk1In0.iSevdocJBnkJs8UZ4dt3BSBPltLr5i8PpC0F_HYUcSw
