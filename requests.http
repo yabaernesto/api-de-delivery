@@ -2,5 +2,7 @@ POST http://localhost:3333/users
 Content-Type: application/json
 
 {
-
+  "name": "Yaba",
+  "email": "ernesto@gmail.com",
+  "password": "123456"
 }
