@@ -3,7 +3,7 @@ Content-Type: application/json
 
 {
   "name": "Yaba",
-  "email": "ernesto@gmail.com",
+  "email": "ernesto@admin.com",
   "password": "123456"
 }
 
@@ -13,7 +13,7 @@ POST http://localhost:3333/sessions
 Content-Type: application/json
 
 {
-  "email": "ernesto@gmail.com",
+  "email": "yaba@gmail.com",
   "password": "123456"
 }
 
@@ -21,4 +21,4 @@ Content-Type: application/json
 
 POST http://localhost:3333/deliveries
 Content-Type: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJydWxlIjoiY3VzdG9tZXIiLCJpYXQiOjE3OTQ2NzU5MDAsImV4cCI6MTc5NDc2MjMwMCwic3ViIjoiMWJkYzU5ZGEtYzcwMi00OGYxLWJhNmMtYWFiZGUyYWFiOTk1In0.iSevdocJBnkJs8UZ4dt3BSBPltLr5i8PpC0F_HYUcSw
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3OTQ2Nzg1MzAsImV4cCI6MTc5NDc2NDkzMCwic3ViIjoiYzc1Y2I3M2EtNDQ2Ny00NjYxLTgwMjYtNTQ4NDE4M2YwZTI1In0.ifd0pf-qlUwhbI1WKhtlTvQQMMVMpycDmhEg5_Kp3i8

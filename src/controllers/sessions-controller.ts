@@ -36,7 +36,7 @@ class SessionsController {
 
     const token = jwt.sign(
       {
-        rule: user.role ?? "customer",
+        role: user.role,
       },
       secret,
       { subject: user.id, expiresIn },

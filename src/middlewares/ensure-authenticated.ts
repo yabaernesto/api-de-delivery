@@ -5,8 +5,8 @@ import { AppError } from "@/utils/app-error";
 import { authJwt } from "@/configs/auth";
 
 interface TokenPayload {
-  role: "customer" | "admin";
-  subject: string;
+  role: "customer" | "sale";
+  sub: string;
 }
 
 export function ensureAuthenticated(
@@ -18,12 +18,12 @@ export function ensureAuthenticated(
     const authHeader = request.headers.authorization;
 
     if (!authHeader) {
-      throw new AppError("");
+      throw new AppError("JWT token not found", 401);
     }
 
-    const [, token] = authHeader.split(" ");
+    const [_, token] = authHeader.split(" ");
 
-    const { role, subject: userId } = verify(
+    const { role, sub: userId } = verify(
       token,
       authJwt.jwt.secret,
     ) as TokenPayload;
@@ -35,6 +35,6 @@ export function ensureAuthenticated(
 
     return next();
   } catch (error) {
-    throw new AppError("Invalid JWT token", 401);
+    throw new AppError("Invalid JWT");
   }
 }
