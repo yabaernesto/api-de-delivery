@@ -21,7 +21,7 @@ Content-Type: application/json
 
 POST http://localhost:3333/deliveries
 Content-Type: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3OTQ3NjEwMTQsImV4cCI6MTc5NDg0NzQxNCwic3ViIjoiYzc1Y2I3M2EtNDQ2Ny00NjYxLTgwMjYtNTQ4NDE4M2YwZTI1In0.jg6sZ5p2mbRK9xdLROss4dkcl4vSZsObe_PXMltQKJg
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3OTQ3NjYzMjQsImV4cCI6MTc5NDg1MjcyNCwic3ViIjoiYzc1Y2I3M2EtNDQ2Ny00NjYxLTgwMjYtNTQ4NDE4M2YwZTI1In0._r8WpDNa15sohYRfZog0OoUkFWD76ak90tg81Lj-VNE
 
 {
   "userId": "1bdc59da-c702-48f1-ba6c-aabde2aab995",
@@ -40,3 +40,21 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiY3VzdG9tZ
 {
   "status": "delivered"
 }
+
+###
+GET http://localhost:3333/deliveries
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3OTQ3NjY3NTEsImV4cCI6MTc5NDg1MzE1MSwic3ViIjoiYzc1Y2I3M2EtNDQ2Ny00NjYxLTgwMjYtNTQ4NDE4M2YwZTI1In0.EFKdYmOLytxS4KJlaDKdneTN7lOrYb6UBDouagNvtis
+
+###
+POST http://localhost:3333/delivery-logs
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3OTQ3NjY3NTEsImV4cCI6MTc5NDg1MzE1MSwic3ViIjoiYzc1Y2I3M2EtNDQ2Ny00NjYxLTgwMjYtNTQ4NDE4M2YwZTI1In0.EFKdYmOLytxS4KJlaDKdneTN7lOrYb6UBDouagNvtis
+
+{
+  "delivery_id": "047683a3-1573-4a2b-aad0-c3440c1f7ddc",
+  "description": "Em transito para Cacuaco"
+}
+
+###
+GET http://localhost:3333/delivery-logs/fc4b29a8-1055-45a6-990d-43f5a06af577/show
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3OTQ3NjY3NTEsImV4cCI6MTc5NDg1MzE1MSwic3ViIjoiYzc1Y2I3M2EtNDQ2Ny00NjYxLTgwMjYtNTQ4NDE4M2YwZTI1In0.EFKdYmOLytxS4KJlaDKdneTN7lOrYb6UBDouagNvtis

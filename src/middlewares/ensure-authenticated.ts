@@ -5,7 +5,7 @@ import { AppError } from "@/utils/app-error";
 import { authJwt } from "@/configs/auth";
 
 interface TokenPayload {
-  role: "customer" | "sale";
+  role: string;
   sub: string;
 }
 
