@@ -21,4 +21,22 @@ Content-Type: application/json
 
 POST http://localhost:3333/deliveries
 Content-Type: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3OTQ2Nzg1MzAsImV4cCI6MTc5NDc2NDkzMCwic3ViIjoiYzc1Y2I3M2EtNDQ2Ny00NjYxLTgwMjYtNTQ4NDE4M2YwZTI1In0.ifd0pf-qlUwhbI1WKhtlTvQQMMVMpycDmhEg5_Kp3i8
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3OTQ3NjEwMTQsImV4cCI6MTc5NDg0NzQxNCwic3ViIjoiYzc1Y2I3M2EtNDQ2Ny00NjYxLTgwMjYtNTQ4NDE4M2YwZTI1In0.jg6sZ5p2mbRK9xdLROss4dkcl4vSZsObe_PXMltQKJg
+
+{
+  "userId": "1bdc59da-c702-48f1-ba6c-aabde2aab995",
+  "description": "Teclado"
+}
+
+###
+GET http://localhost:3333/deliveries
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3OTQ3NjEzMjEsImV4cCI6MTc5NDg0NzcyMSwic3ViIjoiYzc1Y2I3M2EtNDQ2Ny00NjYxLTgwMjYtNTQ4NDE4M2YwZTI1In0.ppyyeYDpZ6hT2PftLPI8D-DVYNdzl8QPhw8p6RB0W5E
+
+###
+PATCH http://localhost:3333/deliveries/047683a3-1573-4a2b-aad0-c3440c1f7ddc/status
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3OTQ3NjEwMTQsImV4cCI6MTc5NDg0NzQxNCwic3ViIjoiYzc1Y2I3M2EtNDQ2Ny00NjYxLTgwMjYtNTQ4NDE4M2YwZTI1In0.jg6sZ5p2mbRK9xdLROss4dkcl4vSZsObe_PXMltQKJg
+
+{
+  "status": "delivered"
+}
